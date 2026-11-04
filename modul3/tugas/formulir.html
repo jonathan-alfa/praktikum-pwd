@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Membuat Form</title>
+</head>
+<body>
+    <form action="formulir.html" method="get">
+        
+        <!-- Nama dan Password -->
+        <label for="nama">Nama :</label>
+        <input type="text" name="nama" id="nama">
+        <br><br>
+        
+        <label for="password">Password :</label>
+        <input type="password" name="password" id="password">
+        
+        <hr>
+        
+        <!-- Jenis Kelamin -->
+        <p>Jenis Kelamin :</p>
+        <input type="radio" name="jenis_kelamin" id="laki_laki" value="laki-laki">
+        <label for="laki_laki">Laki-Laki</label>
+        <br>
+        <input type="radio" name="jenis_kelamin" id="perempuan" value="perempuan">
+        <label for="perempuan">Perempuan</label>
+
+        <hr>
+        
+        <!-- Hobi -->
+        <p>Hobi :</p>
+        <input type="checkbox" name="hobi_baca" id="hobi_baca" value="Membaca buku">
+        <label for="hobi_baca">Membaca buku</label>
+        <br>
+        <input type="checkbox" name="hobi_nulis" id="hobi_nulis" value="Menulis" checked>
+        <label for="hobi_nulis">Menulis</label>
+        <br>
+        <input type="checkbox" name="hobi_mancing" id="hobi_mancing" value="Memancing">
+        <label for="hobi_mancing">Memancing</label>
+
+        <hr>
+        
+        <!-- Asal Kota -->
+        <label for="asal_kota">Asal Kota :</label>
+        <select name="asal_kota" id="asal_kota">
+            <option value="Kota Jakarta">Jakarta</option>
+            <option value="Kota Bandung">Bandung</option>
+            <option value="Kota Semarang" selected>Semarang</option>
+        </select>
+
+        <hr>
+        
+        <!-- Komentar -->
+        <label for="komentar">Komentar Anda:</label>
+        <br>
+        <textarea name="komentar" id="komentar" rows="5" cols="20" placeholder="Silakan katakan isi hati anda"></textarea>
+        <br><br>
+        
+        <!-- Tombol Submit -->
+        <input type="submit" value="Mulai Proses">
+        
+    </form>
+</body>
+</html>

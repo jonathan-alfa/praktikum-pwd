@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Klinik Sehat</title>
+</head>
+<body>
+    <h2>Formulir Pendaftaran Pasien Klinik Sehat</h2>
+    
+    <form action="#" method="POST">
+        <!-- Input Text & Label -->
+        <label for="namaPasien">Nama Pasien:</label><br>
+        <input type="text" id="namaPasien" name="namaPasien"><br><br>
+        
+        <!-- Input Password & Label -->
+        <label for="passwordPasien">Password Portal Pasien (Jika mendaftar online):</label><br>
+        <input type="password" id="passwordPasien" name="passwordPasien"><br><br>
+        
+        <!-- Input Radio & Label -->
+        <label>Metode Pembayaran:</label><br>
+        <input type="radio" id="bpjs" name="pembayaran" value="BPJS">
+        <label for="bpjs">BPJS Kesehatan</label><br>
+        <input type="radio" id="pribadi" name="pembayaran" value="Pribadi">
+        <label for="pribadi">Biaya Pribadi / Umum</label><br><br>
+        
+        <!-- Input Checkbox & Label -->
+        <label>Gejala yang Dialami:</label><br>
+        <input type="checkbox" id="demam" name="gejala" value="Demam">
+        <label for="demam">Demam Tinggi</label><br>
+        <input type="checkbox" id="batuk" name="gejala" value="Batuk">
+        <label for="batuk">Batuk / Pilek</label><br>
+        <input type="checkbox" id="pusing" name="gejala" value="Pusing">
+        <label for="pusing">Pusing / Sakit Kepala</label><br><br>
+        
+        <!-- Select & Label -->
+        <label for="poliTujuan">Pilih Poli Tujuan:</label><br>
+        <select id="poliTujuan" name="poliTujuan">
+            <option value="Umum">Poli Umum</option>
+            <option value="Gigi">Poli Gigi</option>
+            <option value="KIA">Poli KIA (Ibu dan Anak)</option>
+        </select><br><br>
+        
+        <!-- Textarea & Label -->
+        <label for="keluhan">Riwayat Penyakit & Keluhan Detail:</label><br>
+        <textarea id="keluhan" name="keluhan" rows="5" cols="40"></textarea><br><br>
+        
+        <!-- Input Submit -->
+        <input type="submit" value="Daftar Periksa">
+    </form>
+</body>
+</html>
