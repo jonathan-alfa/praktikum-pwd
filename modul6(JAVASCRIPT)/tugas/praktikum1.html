@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum1</title>
+</head>
+<script lang="Javascript">
+    function test() {
+        var nilaiangka = document.kirim.angka.value
+        if (nilaiangka <= 40) {
+            document.kirim.hasil.value="E"
+        }
+        else if(nilaiangka >= 41 && nilaiangka <= 55) {
+            document.kirim.hasil.value="D"
+        }
+        else if(nilaiangka >= 56 && nilaiangka <= 60) {
+            document.kirim.hasil.value="C"
+        }
+        else if(nilaiangka >= 61 && nilaiangka <= 65) {
+            document.kirim.hasil.value="BC"
+        }
+        else if(nilaiangka >= 66 && nilaiangka <= 70) {
+            document.kirim.hasil.value="B"
+        }
+        else if(nilaiangka >= 71 && nilaiangka <= 80) {
+            document.kirim.hasil.value="AB"
+        }
+        else {
+            document.kirim.hasil.value="A"
+        }
+    }
+</script>
+<body>
+    <form action="post" name="kirim">
+        <p>
+            Masukkan Angka(0-100) : <input type="text" name="angka" size="20">
+            Hasilnya : <input type="text" name="hasil" size="20" readonly>
+        </p>
+        <p><input type="button" value="submit" name="b1" onclick=test()></p>
+    </form>
+</body>
+</html>

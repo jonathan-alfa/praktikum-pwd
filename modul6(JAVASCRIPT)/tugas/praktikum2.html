@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+</head>
+    <script language="JavaScript">
+        function hitung(operator) {
+            var bil1 = document.kalkulator.bil1.value;
+            var bil2 = document.kalkulator.bil2.value;
+            var hasil = 0;
+
+            if (operator == '+') {
+                hasil = (bil1 * 1) + (bil2 * 1);
+            } else if (operator == '-') {
+                hasil = bil1 - bil2;
+            } else if (operator == 'x') {
+                hasil = bil1 * bil2;
+            } else if (operator == '/') {
+                hasil = bil1 / bil2;
+            }
+
+            document.kalkulator.hasil.value = hasil;
+        }
+    </script>
+<body>
+    <h3>Program Kalkulator Sederhana</h3>
+    <form name="kalkulator">
+        <p>Bil 1 : <input type="text" name="bil1"></p>
+        <p>Bil 2 : <input type="text" name="bil2"></p>
+        <p>
+            <input type="button" value="+" onclick="hitung('+')">
+            <input type="button" value="-" onclick="hitung('-')">
+            <input type="button" value="x" onclick="hitung('x')">
+            <input type="button" value="/" onclick="hitung('/')">
+        </p>
+        <p>Hasil : <input type="text" name="hasil"></p>
+    </form>
+
+    <script language="JavaScript">
+        document.write("Dimodifikasi terakhir pada " + document.lastModified);
+    </script>
+</body>
+</html>
