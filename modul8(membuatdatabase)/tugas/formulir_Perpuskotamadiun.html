@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Perpustakaan Kota Madiun</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="judul">
+        <h1>Perpustakaan Kota Madiun</h1>
+        <h2>Data Peminjaman Buku</h2>
+    </div>
+    <br/>
+    <h3>Daftar Peminjam</h3>
+    <table border="1" class="table">
+        <tr>
+            <th>ID Anggota</th>
+            <th>Nama Anggota</th>
+            <th>Judul Buku</th>
+            <th>Tanggal Pinjam</th>
+        </tr>
+        <?php
+        include "koneksi.php";
+        $query = mysqli_query($host, "SELECT * FROM perpus_kota_madiun") or die(mysqli_error($host));
+        while($data = mysqli_fetch_array($query)){
+        ?>
+        <tr>
+            <td><?php echo $data['id_anggota']; ?></td>
+            <td><?php echo $data['nama_anggota']; ?></td>
+            <td><?php echo $data['judul_buku']; ?></td>
+            <td><?php echo $data['tgl_pinjam']; ?></td>
+        </tr>
+        <?php } ?>
+    </table>
+</body>
+</html>
